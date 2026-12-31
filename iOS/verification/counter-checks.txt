@@ -1,0 +1,33 @@
+phone
+Test Case '-[TransferUITests.TransferTests testNavigation]' started.
+    t =    30.56s Waiting 4.0s for StaticText (First Match) to exist
+    t =    31.58s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    31.58s         Checking existence of `StaticText (First Match)`
+    t =    31.61s Checking existence of `Button (First Match)`
+    t =    31.87s Added attachment named '首页'
+    t =    39.82s Added attachment named '收发文本'
+    t =    44.12s Added attachment named '设备管理'
+    t =    46.78s Added attachment named '设备码'
+    t =    52.22s Added attachment named '添加设备'
+    t =    58.36s Added attachment named '历史记录'
+    t =    62.48s Added attachment named '本机设置'
+Test Case '-[TransferUITests.TransferTests testNavigation]' passed (65.382 seconds).
+Test Suite 'Selected tests' passed at 2026-12-28 21:40:51.240.
+** TEST EXECUTE SUCCEEDED **
+pad
+Test Case '-[TransferUITests.TransferTests testNavigation]' started.
+    t =    24.19s Waiting 4.0s for StaticText (First Match) to exist
+    t =    25.23s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    25.23s         Checking existence of `StaticText (First Match)`
+    t =    25.37s Checking existence of `Button (First Match)`
+    t =    25.82s Added attachment named '首页'
+    t =    29.04s Added attachment named '横屏'
+    t =    37.75s Added attachment named '收发文本'
+    t =    41.99s Added attachment named '设备管理'
+    t =    44.66s Added attachment named '设备码'
+    t =    49.62s Added attachment named '添加设备'
+    t =    56.33s Added attachment named '历史记录'
+    t =    60.19s Added attachment named '本机设置'
+Test Case '-[TransferUITests.TransferTests testNavigation]' passed (62.815 seconds).
+Test Suite 'Selected tests' passed at 2026-12-28 21:44:11.020.
+** TEST EXECUTE SUCCEEDED **

@@ -1,0 +1,1 @@
+共 107 个文件。设备、文件、文件夹各使用同类 generic.png 兜底。icons 内的操作图标以 Lucide 为基础，运行时 PNG 放在 Android/artwork/icons 中。按钮、卡片按 tokens.json 和 layouts.json 在原生控件中绘制。二维码根据本机配置实时生成。

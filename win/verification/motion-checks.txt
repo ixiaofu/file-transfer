@@ -1,0 +1,12 @@
+a95acd61ba84597d58f5ab3c1f06e0246fe4a87155cf379649383b7506491162  FileTransfer.exe
+=== RUN   TestTransferMotion
+    motion_windows_test.go:29: system reduced motion false
+    motion_windows_test.go:137: sending: tail delta 139, opposite 0
+    motion_windows_test.go:137: receiving: tail delta 289, opposite 0
+    motion_windows_test.go:137: sending-reduced: tail delta 89, opposite 0
+    motion_windows_test.go:137: receiving-reduced: tail delta 204, opposite 0
+--- PASS: TestTransferMotion (2.06s)
+=== RUN   TestLiveTransferFrames
+    motion_windows_test.go:245: 128 MiB transferred; 9 distinct active window frames in 269.6663ms
+--- PASS: TestLiveTransferFrames (1.67s)
+PASS

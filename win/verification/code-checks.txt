@@ -1,0 +1,6 @@
+=== RUN   TestDeviceCode
+--- PASS: TestDeviceCode (0.00s)
+PASS
+=== RUN   TestRender
+--- PASS: TestRender (2.68s)
+PASS

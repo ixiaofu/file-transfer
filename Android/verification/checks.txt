@@ -1,0 +1,119 @@
+注: MainActivity.java使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): false
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+
+andshots/local-code.png PASS QR v1 address and port
+
+PASS QR-only decoding, peer selected, bidirectional file and text, Photos and mixed task
+
+/sdcard/Android/data/com.lywildcard.filetransfer/files/./: 15 files pulled, 0 skipped. 33.7 MB/s (5162039 bytes in 0.146s)
+peer Android Phone Android Phone text Android 发送回执
+第二行
+旅行相册 传输完成 album true
+项目源码 传输完成 album false
+移动端样本.txt 传输完成 album false
+PASS Android Phone
+/sdcard/Download/项目源码/.config/hello.txt
+/sdcard/Download/项目源码/封面.png
+/sdcard/Download/项目源码 (2)/.config/hello.txt
+/sdcard/Download/项目源码 (2)/封面.png
+/sdcard/Download/项目源码 (3)/.config/hello.txt
+/sdcard/Download/项目源码 (3)/封面.png
+/sdcard/Download/项目源码 (4)/.config/hello.txt
+/sdcard/Download/项目源码 (4)/封面.png
+/sdcard/Download/项目源码 (5)/.config/hello.txt
+/sdcard/Download/项目源码 (5)/封面.png
+/sdcard/Download/项目源码 (6)/.config/hello.txt
+/sdcard/Download/项目源码 (6)/封面.png
+
+PASS home, empty queue, text state and live rates layout
+
+
+PASS home, empty queue, text state and live rates layout
+
+
+PASS home, empty queue, text state and live rates layout
+
+
+PASS home, empty queue, text state and live rates layout
+
+phone 并发文件  0 / 10 android.widget.TextView clickable=false
+phone 并发文件  0 / 10 android.widget.TextView clickable=false
+PASS count stays on home, history icon opens history
+PASS home, empty queue, text state and live rates layout
+
+tablet 并发文件  0 / 10 android.widget.TextView clickable=false
+tablet 并发文件  0 / 10 android.widget.TextView clickable=false
+PASS count stays on home, history icon opens history
+PASS home, empty queue, text state and live rates layout
+
+
+早期版本的权限和核心测试记录
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 332 ms
+tap 设备管理
+tap 扫一扫
+['Allow FileTransfer to take pictures and record video?', 'WHILE USING THE APP', 'ONLY THIS TIME', 'DON’T ALLOW']
+tap com.android.permissioncontroller:id/permission_deny_button
+tap 扫一扫
+['FileTransfer', 'Archive', 'Uninstall', 'Force stop', 'Notifications', 'Off', 'Permissions', 'No permissions granted', 'Storage & cache', '16.39 MB used in internal storage', 'Mobile data usage', 'No data used', 'App battery usage', 'No battery use since last full charge', 'Open by default', 'Allow app to open supported links', 'Navigate up', 'Open', 'App info']
+        android.permission.CAMERA: granted=false, flags=[ USER_SET|USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+
+/sdcard/Download/: 6 files pulled, 0 skipped. 9.9 MB/s (234267 bytes in 0.023s)
+/sdcard/Pictures/FileTransfer/: 6 files pulled, 0 skipped. 35.3 MB/s (550530 bytes in 0.015s)
+PASS all 6 MediaStore images, 3 mixed folders with hidden files and empty directories
+Row: 0 _display_name=ipad.png, relative_path=Pictures/FileTransfer/
+Row: 1 _display_name=iphone.png, relative_path=Pictures/FileTransfer/
+Row: 2 _display_name=ipad (1).png, relative_path=Pictures/FileTransfer/
+Row: 3 _display_name=iphone (1).png, relative_path=Pictures/FileTransfer/
+Row: 4 _display_name=ipad (2).png, relative_path=Pictures/FileTransfer/
+Row: 5 _display_name=iphone (2).png, relative_path=Pictures/FileTransfer/
+OK: killing emulator, bye bye
+OK
+removed test phone
+removed test pad
+
+=== RUN   TestDeviceCode
+--- PASS: TestDeviceCode (0.00s)
+=== RUN   TestDuplex
+--- PASS: TestDuplex (1.34s)
+=== RUN   TestResume
+--- PASS: TestResume (2.07s)
+=== RUN   TestPathsAndRollback
+--- PASS: TestPathsAndRollback (0.05s)
+=== RUN   TestHeartbeat
+--- PASS: TestHeartbeat (9.29s)
+=== RUN   TestAlbumTransaction
+--- PASS: TestAlbumTransaction (0.42s)
+=== RUN   TestPermissionGate
+--- PASS: TestPermissionGate (0.02s)
+=== RUN   TestFinderAttributesAndPublish
+--- PASS: TestFinderAttributesAndPublish (0.00s)
+=== RUN   TestIntegrityRetryAndReceiverResume
+--- PASS: TestIntegrityRetryAndReceiverResume (0.18s)
+=== RUN   TestManualPauseAndSourceChange
+--- PASS: TestManualPauseAndSourceChange (0.25s)
+=== RUN   TestConnectionLimit
+--- PASS: TestConnectionLimit (0.00s)
+=== RUN   TestBrokenDirectory
+--- PASS: TestBrokenDirectory (0.00s)
+=== RUN   TestPairing
+--- PASS: TestPairing (1.32s)
+PASS
+ok  	filetransfer/android/transfer	20.345s
+=== RUN   TestCatalog
+--- PASS: TestCatalog (2.10s)
+=== RUN   TestCover
+--- PASS: TestCover (0.01s)
+PASS
+ok  	filetransfer/android/artwork	4.068s

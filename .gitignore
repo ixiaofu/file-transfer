@@ -1,0 +1,70 @@
+# 本机发布配置与签名私钥。保留 transfer-server.local.json.default 模板。
+/transfer-server.local.json
+*.p12
+*.pfx
+*.jks
+*.keystore
+/Android/key.properties
+
+# macOS 在 Windows 共享目录生成的元数据及资源管理器缓存
+._*
+.DS_Store
+.AppleDouble/
+__MACOSX/
+Thumbs.db
+[Dd]esktop.ini
+
+# 各端本地编译产物。保留源码、图标、第三方依赖和共享构建方案。
+/win/*.exe
+/win/*.syso
+/mac/*.app/
+/mac/FileTransfer*.zip
+/iOS/*.app/
+/iOS/*.ipa
+/iOS/FileTransfer*.zip
+/iOS/Core/*/libTransfer.a
+/iOS/Core/*/libTransfer.h
+/Android/**/*.apk
+/Android/**/*.aab
+/Android/Core/*/libtransfer.so
+
+# 局域网发布时生成的安装包副本及校验清单
+/transfer/downloads/
+
+# Xcode 个人状态、编译缓存和调试产物
+xcuserdata/
+*.xcuserstate
+*.xcuserstate.sb-*
+DerivedData/
+/iOS/build/
+/mac/build/
+*.xcarchive/
+*.xcresult/
+*.dSYM/
+
+# Android SDK 本机配置、IDE 缓存及构建中间文件
+.idea/
+*.iml
+/Android/local.properties
+/Android/.gradle/
+/Android/.cxx/
+/Android/build/
+/Android/**/*.class
+/Android/**/*.dex
+/Android/**/*.apk.idsig
+
+# Go 测试、覆盖率和性能分析
+*.test
+*.test.exe
+coverage.out
+coverage.html
+*.pprof
+__debug_bin*
+
+# 测试脚本缓存和临时文件
+__pycache__/
+*.pyc
+*.log
+*.tmp
+*.swp
+*~

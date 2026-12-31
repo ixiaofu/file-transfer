@@ -1,0 +1,37 @@
+all modules verified
+daae3edb400788ec2697e3119709d76ecf36b902b12d9ebe9b0311befd3b8350  FileTransfer.exe
+FileTransfer.exe: PE32+ executable (GUI) x86-64, for MS Windows
+=== RUN   TestDuplex
+--- PASS: TestDuplex (0.58s)
+=== RUN   TestResume
+--- PASS: TestResume (0.51s)
+=== RUN   TestPathsAndRollback
+--- PASS: TestPathsAndRollback (0.01s)
+=== RUN   TestHeartbeat
+--- PASS: TestHeartbeat (9.27s)
+=== RUN   TestIntegrityRetryAndReceiverResume
+--- PASS: TestIntegrityRetryAndReceiverResume (0.17s)
+=== RUN   TestManualPauseAndSourceChange
+--- PASS: TestManualPauseAndSourceChange (0.25s)
+=== RUN   TestConnectionLimit
+--- PASS: TestConnectionLimit (0.00s)
+=== RUN   TestBrokenDirectory
+--- PASS: TestBrokenDirectory (0.00s)
+PASS
+=== RUN   TestCatalog
+--- PASS: TestCatalog (0.10s)
+=== RUN   TestCover
+--- PASS: TestCover (0.00s)
+PASS
+=== RUN   TestNativeWindow
+    smoke_windows_test.go:29: HWND 2359338 OLE true drop true tray false
+--- PASS: TestNativeWindow (3.32s)
+=== RUN   TestEXE
+    smoke_windows_test.go:66: started pid 7380 port 50460
+    smoke_windows_test.go:76: window name "FileTransfer" style 6cf0000 visible 0
+    smoke_windows_test.go:121: window before closing style 16cf0000 visible 0
+    smoke_windows_test.go:133: EXE launched, window 2424874 text ack, file saved, closed
+--- PASS: TestEXE (1.61s)
+=== RUN   TestRender
+--- PASS: TestRender (2.82s)
+PASS

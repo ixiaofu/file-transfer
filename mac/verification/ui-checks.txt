@@ -1,0 +1,78 @@
+FileTransfer 1.0.1 (2)
+FileTransfer-macOS.zip SHA-256 19a9300320c8d43513577c7a1fb0eeaa82f6cdad04e3a8dc50e8f1f925901544
+
+=== ui-retest.log ===
+# filetransfer/mac.test
+ld: warning: ignoring duplicate libraries: '-lobjc'
+=== RUN   TestBundle
+    bundle_darwin_test.go:55: started signed app pid 22183
+    bundle_darwin_test.go:72: connected Mac mini
+    bundle_darwin_test.go:95: authenticated session, Chinese text receipt, saved file verified
+--- PASS: TestBundle (4.45s)
+=== RUN   TestDisplayScale
+=== RUN   TestDisplayScale/standard
+=== RUN   TestDisplayScale/compact
+=== RUN   TestDisplayScale/retina
+=== RUN   TestDisplayScale/laptop
+=== RUN   TestDisplayScale/wide
+=== RUN   TestDisplayScale/tall
+--- PASS: TestDisplayScale (1.33s)
+    --- PASS: TestDisplayScale/standard (0.51s)
+    --- PASS: TestDisplayScale/compact (0.32s)
+    --- PASS: TestDisplayScale/retina (0.14s)
+    --- PASS: TestDisplayScale/laptop (0.12s)
+    --- PASS: TestDisplayScale/wide (0.14s)
+    --- PASS: TestDisplayScale/tall (0.11s)
+=== RUN   TestScrollbar
+--- PASS: TestScrollbar (0.00s)
+=== RUN   TestRender
+    ui_darwin_test.go:292: device Mac mini face PingFang SC
+--- PASS: TestRender (2.11s)
+PASS
+ok  	filetransfer/mac	8.270s
+
+=== native-retest.log ===
+# filetransfer/mac.test
+ld: warning: ignoring duplicate libraries: '-lobjc'
+=== RUN   TestAppKit
+    native_darwin_test.go:40: visible AppKit window, native close/minimize/zoom buttons, menu and drag destination
+    native_darwin_test.go:41: native window button center from top 16
+    native_darwin_test.go:69: NSWindow mouse events: settings, reveal password, switch, permissions, back, history, devices
+    native_darwin_test.go:83: receives while closed
+    native_darwin_test.go:97: menu reopen, settings, directory chooser and cancel
+    native_darwin_test.go:124: private file URL pasteboard: rejected without selection, delivered to selected peer
+    native_darwin_test.go:127: NSWindow mouse events: task row and return
+    native_darwin_test.go:134: NSWindow mouse events: file and folder pickers opened and cancelled
+    native_darwin_test.go:159: application quit
+--- PASS: TestAppKit (7.09s)
+PASS
+ok  	filetransfer/mac	7.885s
+
+=== direct-app.log ===
+# filetransfer/mac.test
+ld: warning: ignoring duplicate libraries: '-lobjc'
+=== RUN   TestBundle
+    bundle_darwin_test.go:55: started signed app pid 22458
+    bundle_darwin_test.go:72: connected Mac mini
+    bundle_darwin_test.go:95: authenticated session, Chinese text receipt, saved file verified
+--- PASS: TestBundle (3.25s)
+PASS
+ok  	filetransfer/mac	3.645s
+
+=== ui-rebuild.log ===
+Info.plist: OK
+# filetransfer/mac
+ld: warning: ignoring duplicate libraries: '-lobjc'
+# filetransfer/mac
+ld: warning: ignoring duplicate libraries: '-lobjc'
+/var/folders/rm/1hxm3l_s5dv1jx677_421n300000gn/T/tmp.pTs2LWLU5M/FileTransfer.app: replacing existing signature
+/var/folders/rm/1hxm3l_s5dv1jx677_421n300000gn/T/tmp.pTs2LWLU5M/FileTransfer.app: valid on disk
+/var/folders/rm/1hxm3l_s5dv1jx677_421n300000gn/T/tmp.pTs2LWLU5M/FileTransfer.app: satisfies its Designated Requirement
+<build>/ui-final-rebuild/FileTransfer.app: valid on disk
+<build>/ui-final-rebuild/FileTransfer.app: satisfies its Designated Requirement
+<build>/ui-final-rebuild/FileTransfer.app/Contents/MacOS/FileTransfer: Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64]
+<build>/ui-final-rebuild/FileTransfer.app/Contents/MacOS/FileTransfer (for architecture x86_64):	Mach-O 64-bit executable x86_64
+<build>/ui-final-rebuild/FileTransfer.app/Contents/MacOS/FileTransfer (for architecture arm64):	Mach-O 64-bit executable arm64
+Verified identical rebuilt executable
+ok  	filetransfer/mac/transfer	13.960s
+ok  	filetransfer/mac/artwork	3.134s

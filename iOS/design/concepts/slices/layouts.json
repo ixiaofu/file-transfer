@@ -1,0 +1,28 @@
+{
+  "unit": "pt",
+  "compact": {
+    "width": 402,
+    "height": 874,
+    "gutter": 18,
+    "textColumns": 1,
+    "heroHeight": 148
+  },
+  "regular": {
+    "width": 834,
+    "height": 1194,
+    "minWidth": 700,
+    "maxContentWidth": 920,
+    "gutter": 32,
+    "textColumns": 2,
+    "heroHeight": 230
+  },
+  "shared": {
+    "title": 21,
+    "backIcon": 20,
+    "iconTitleSpacing": 10,
+    "minimumTap": 44,
+    "primaryButtonHeight": 48,
+    "rowGap": 12,
+    "cardRadius": 18
+  }
+}

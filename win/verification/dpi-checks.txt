@@ -1,0 +1,83 @@
+=== RUN   TestDisplayScale
+=== RUN   TestDisplayScale/standard
+=== RUN   TestDisplayScale/compact
+=== RUN   TestDisplayScale/wide
+=== RUN   TestDisplayScale/125
+=== RUN   TestDisplayScale/150
+=== RUN   TestDisplayScale/175
+=== RUN   TestDisplayScale/200
+=== RUN   TestDisplayScale/4k
+=== RUN   TestDisplayScale/250
+=== RUN   TestDisplayScale/tall
+=== RUN   TestDisplayScale/back-to-standard
+--- PASS: TestDisplayScale (0.35s)
+    --- PASS: TestDisplayScale/standard (0.05s)
+    --- PASS: TestDisplayScale/compact (0.00s)
+    --- PASS: TestDisplayScale/wide (0.00s)
+    --- PASS: TestDisplayScale/125 (0.00s)
+    --- PASS: TestDisplayScale/150 (0.00s)
+    --- PASS: TestDisplayScale/175 (0.00s)
+    --- PASS: TestDisplayScale/200 (0.00s)
+    --- PASS: TestDisplayScale/4k (0.00s)
+    --- PASS: TestDisplayScale/250 (0.00s)
+    --- PASS: TestDisplayScale/tall (0.00s)
+    --- PASS: TestDisplayScale/back-to-standard (0.00s)
+=== RUN   TestMonitorWorkArea
+=== RUN   TestMonitorWorkArea/720p
+=== RUN   TestMonitorWorkArea/1080p
+=== RUN   TestMonitorWorkArea/fractional
+=== RUN   TestMonitorWorkArea/4k
+=== RUN   TestMonitorWorkArea/4k-250
+=== RUN   TestMonitorWorkArea/portrait
+--- PASS: TestMonitorWorkArea (0.00s)
+    --- PASS: TestMonitorWorkArea/720p (0.00s)
+    --- PASS: TestMonitorWorkArea/1080p (0.00s)
+    --- PASS: TestMonitorWorkArea/fractional (0.00s)
+    --- PASS: TestMonitorWorkArea/4k (0.00s)
+    --- PASS: TestMonitorWorkArea/4k-250 (0.00s)
+    --- PASS: TestMonitorWorkArea/portrait (0.00s)
+=== RUN   TestDisplayRender
+=== RUN   TestDisplayRender/compact
+=== RUN   TestDisplayRender/standard
+=== RUN   TestDisplayRender/125
+=== RUN   TestDisplayRender/150
+=== RUN   TestDisplayRender/200
+=== RUN   TestDisplayRender/wide
+=== RUN   TestDisplayRender/250
+--- PASS: TestDisplayRender (2.28s)
+    --- PASS: TestDisplayRender/compact (0.09s)
+    --- PASS: TestDisplayRender/standard (0.07s)
+    --- PASS: TestDisplayRender/125 (0.12s)
+    --- PASS: TestDisplayRender/150 (0.15s)
+    --- PASS: TestDisplayRender/200 (0.25s)
+    --- PASS: TestDisplayRender/wide (0.30s)
+    --- PASS: TestDisplayRender/250 (0.31s)
+=== RUN   TestTransferMotion
+    motion_windows_test.go:29: system reduced motion false
+    motion_windows_test.go:137: sending: tail delta 139, opposite 0
+    motion_windows_test.go:137: receiving: tail delta 289, opposite 0
+    motion_windows_test.go:137: sending-reduced: tail delta 89, opposite 0
+    motion_windows_test.go:137: receiving-reduced: tail delta 204, opposite 0
+--- PASS: TestTransferMotion (1.93s)
+=== RUN   TestLiveTransferFrames
+    motion_windows_test.go:245: 128 MiB transferred; 10 distinct active window frames in 302.8808ms
+--- PASS: TestLiveTransferFrames (1.67s)
+=== RUN   TestNativeWindow
+    smoke_windows_test.go:31: HWND 49938488 OLE true drop true tray false
+--- PASS: TestNativeWindow (3.27s)
+=== RUN   TestEXE
+    smoke_windows_test.go:68: started pid 3316 port 50613
+    smoke_windows_test.go:78: window name "FileTransfer" style 6cf0000 visible 0
+    smoke_windows_test.go:123: per-monitor scale 1.00 work (0,0)-(1024,768) window {Left:0 Top:64 Right:1024 Bottom:704} min (1024,640)
+    smoke_windows_test.go:124: window before closing style 16cf0000 visible 0
+    smoke_windows_test.go:136: EXE launched, window 50004024 text ack, file saved, closed
+--- PASS: TestEXE (1.55s)
+=== RUN   TestRender
+    ui_windows_test.go:140: PASS: count is static, separate history button works
+--- PASS: TestRender (2.63s)
+PASS
+
+ok  	filetransfer/win/transfer	14.111s
+ok  	filetransfer/win/artwork	3.128s
+
+SHA-256  cecb2a8973579b5a5a6ee5aaba2be87f7a8b27a7557f420ed27d8a02c3d80cfe  FileTransfer.exe

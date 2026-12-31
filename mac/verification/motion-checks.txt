@@ -1,0 +1,21 @@
+b6b74485154d85a7f149d36b47313abfbda6ba9c78d3f9ebbac7722bcffea3c0  FileTransfer-macOS.zip
+# filetransfer/mac.test
+ld: warning: ignoring duplicate libraries: '-lobjc'
+=== RUN   TestTransferMotion
+    motion_darwin_test.go:29: system reduced motion false
+    motion_darwin_test.go:137: sending: tail delta 139, opposite 0
+    motion_darwin_test.go:137: receiving: tail delta 289, opposite 0
+    motion_darwin_test.go:137: sending-reduced: tail delta 89, opposite 0
+    motion_darwin_test.go:137: receiving-reduced: tail delta 204, opposite 0
+--- PASS: TestTransferMotion (1.31s)
+PASS
+ok  	filetransfer/mac	1.904s
+# filetransfer/mac.test
+ld: warning: ignoring duplicate libraries: '-lobjc'
+=== RUN   TestBundle
+    bundle_darwin_test.go:55: started signed app pid 51373
+    bundle_darwin_test.go:72: connected Mac mini
+    bundle_darwin_test.go:95: authenticated session, Chinese text receipt, saved file verified
+--- PASS: TestBundle (2.73s)
+PASS
+ok  	filetransfer/mac	3.080s

@@ -1,0 +1,7 @@
+# filetransfer/mac.test
+ld: warning: ignoring duplicate libraries: '-lobjc'
+=== RUN   TestRender
+    ui_darwin_test.go:303: device Mac mini face PingFang SC
+--- PASS: TestRender (2.95s)
+PASS
+ok  	filetransfer/mac	3.860s

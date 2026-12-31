@@ -1,0 +1,94 @@
+=== race ===
+=== RUN   TestDuplex
+--- PASS: TestDuplex (0.98s)
+=== RUN   TestResume
+--- PASS: TestResume (1.24s)
+=== RUN   TestPathsAndRollback
+--- PASS: TestPathsAndRollback (0.00s)
+=== RUN   TestHeartbeat
+--- PASS: TestHeartbeat (9.26s)
+=== RUN   TestPermissionGate
+--- PASS: TestPermissionGate (0.01s)
+=== RUN   TestFinderAttributesAndPublish
+--- PASS: TestFinderAttributesAndPublish (0.00s)
+=== RUN   TestIntegrityRetryAndReceiverResume
+--- PASS: TestIntegrityRetryAndReceiverResume (0.14s)
+=== RUN   TestManualPauseAndSourceChange
+--- PASS: TestManualPauseAndSourceChange (0.26s)
+=== RUN   TestConnectionLimit
+--- PASS: TestConnectionLimit (0.01s)
+=== RUN   TestBrokenDirectory
+--- PASS: TestBrokenDirectory (0.00s)
+PASS
+ok  	filetransfer/mac/transfer	13.999s
+=== RUN   TestCatalog
+--- PASS: TestCatalog (1.50s)
+=== RUN   TestCover
+--- PASS: TestCover (0.00s)
+PASS
+ok  	filetransfer/mac/artwork	3.131s
+
+=== lan ===
+# filetransfer/mac.test
+ld: warning: ignoring duplicate libraries: '-lobjc'
+=== RUN   TestInterop
+    interop_darwin_test.go:93: Windows received macOS UTF-8 text, bytes, empty folder and hidden attribute
+        
+    interop_darwin_test.go:110: macOS received Windows UTF-8 text, bytes, empty folder and hidden attribute
+--- PASS: TestInterop (1.00s)
+PASS
+ok  	filetransfer/mac	1.606s
+
+=== ui-final ===
+# filetransfer/mac.test
+ld: warning: ignoring duplicate libraries: '-lobjc'
+=== RUN   TestBundle
+    bundle_darwin_test.go:55: started signed app pid 17539
+    bundle_darwin_test.go:72: connected Mac mini
+    bundle_darwin_test.go:95: authenticated session, Chinese text receipt, saved file verified
+--- PASS: TestBundle (3.72s)
+=== RUN   TestRender
+    ui_darwin_test.go:292: device Mac mini face System Font
+--- PASS: TestRender (2.30s)
+PASS
+ok  	filetransfer/mac	6.390s
+
+=== native-final ===
+# filetransfer/mac.test
+ld: warning: ignoring duplicate libraries: '-lobjc'
+=== RUN   TestAppKit
+    native_darwin_test.go:40: visible AppKit window, native close/minimize/zoom buttons, menu and drag destination
+    native_darwin_test.go:54: receives while closed
+    native_darwin_test.go:67: menu reopen, settings, directory chooser and cancel
+    native_darwin_test.go:94: private file URL pasteboard: rejected without selection, delivered to selected peer
+    native_darwin_test.go:111: application quit
+--- PASS: TestAppKit (4.65s)
+PASS
+ok  	filetransfer/mac	5.296s
+
+=== mounted ===
+# filetransfer/mac.test
+ld: warning: ignoring duplicate libraries: '-lobjc'
+=== RUN   TestBundle
+    bundle_darwin_test.go:55: started signed app pid 17881
+    bundle_darwin_test.go:72: connected Mac mini
+    bundle_darwin_test.go:95: authenticated session, Chinese text receipt, saved file verified
+--- PASS: TestBundle (2.45s)
+PASS
+ok  	filetransfer/mac	2.820s
+
+=== rebuild ===
+Info.plist: OK
+# filetransfer/mac
+ld: warning: ignoring duplicate libraries: '-lobjc'
+# filetransfer/mac
+ld: warning: ignoring duplicate libraries: '-lobjc'
+/var/folders/rm/1hxm3l_s5dv1jx677_421n300000gn/T/tmp.DtXQ1Oz7qU/FileTransfer.app: replacing existing signature
+/var/folders/rm/1hxm3l_s5dv1jx677_421n300000gn/T/tmp.DtXQ1Oz7qU/FileTransfer.app: valid on disk
+/var/folders/rm/1hxm3l_s5dv1jx677_421n300000gn/T/tmp.DtXQ1Oz7qU/FileTransfer.app: satisfies its Designated Requirement
+/private/tmp/ft-mac-01a2ba87/rebuilt/FileTransfer.app: valid on disk
+/private/tmp/ft-mac-01a2ba87/rebuilt/FileTransfer.app: satisfies its Designated Requirement
+/private/tmp/ft-mac-01a2ba87/rebuilt/FileTransfer.app/Contents/MacOS/FileTransfer: Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64]
+/private/tmp/ft-mac-01a2ba87/rebuilt/FileTransfer.app/Contents/MacOS/FileTransfer (for architecture x86_64):	Mach-O 64-bit executable x86_64
+/private/tmp/ft-mac-01a2ba87/rebuilt/FileTransfer.app/Contents/MacOS/FileTransfer (for architecture arm64):	Mach-O 64-bit executable arm64
+

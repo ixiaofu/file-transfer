@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FileTransfer · 五端传输动效对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#071225;color:#f4f8ff;font:16px/1.6 "PingFang SC","Microsoft Yahei",sans-serif}main{width:min(1170px,94%);margin:auto;padding-bottom:80px}header,nav,section,footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header{padding:24px 0;border-bottom:1px solid #233950}b,em,a{color:#48ebe8;text-decoration:none;font-style:normal}i{font-style:normal;color:#c2a2ff}h1{font-size:clamp(25px,4vw,39px);margin:32px 0 4px}p,small{color:#afc4db}p{margin:2px 0 24px}nav{justify-content:flex-start;gap:7px}button{font:inherit;color:#c2d5ea;background:#11233b;border:1px solid #29415d;padding:7px 15px;border-radius:12px;cursor:pointer}button[aria-pressed=true]{background:#48ebe8;color:#041826;border-color:#48ebe8}button:hover,a:hover{filter:brightness(1.25)}figure{margin:18px 0;background:#061124;border:1px solid #203952;border-radius:18px;overflow:hidden}figcaption{background:#102039;padding:10px 16px;font-size:14px;display:flex;justify-content:space-between}img{display:block;width:100%;height:100%;object-fit:contain}#screen img{max-height:79vh;margin:auto;width:auto;max-width:100%}#screen{padding:18px;background:#0d1e34}#pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}#pair figure{margin:14px 0}#pair div{aspect-ratio:4.3;overflow:hidden;position:relative}#pair .desktop img{position:absolute;top:-12%;width:100%;height:auto}#pair .mobile img{object-fit:cover}input{accent-color:#48ebe8;width:100%;height:28px}output{font-variant-numeric:tabular-nums;font-size:20px;color:#48ebe8}footer{border-top:1px solid #223b58;padding-top:16px}h2{margin:30px 0 10px}small{font-size:14px}summary{cursor:pointer} @media(max-width:720px){#pair{grid-template-columns:1fr;gap:4px}#pair figure{margin:5px 0}button{font-size:14px;padding:7px 10px}#screen{padding:6px}nav{gap:5px}figcaption{padding:6px 12px}}
+</style>
+<main>
+<header><strong><b>❯❯</b>　FileTransfer</strong><a href="五端互传业务流程图.html#page-22">业务流程　22 ↗</a></header>
+<h1>传输动效对照</h1><p>用同一个时间点检查方向和位置，再切换到完整界面，查看流光与速率、设备、进度条之间的间距。</p>
+<nav id="devices" aria-label="设备"></nav>
+<div id="pair"><figure><figcaption>macOS 基准 <b>01</b></figcaption><div class="desktop"><img id="ref" alt="macOS 双向传输"></div></figure><figure><figcaption><span id="name"></span><b>02</b></figcaption><div id="crop"><img id="test" alt="所选平台双向传输"></div></figure></div>
+<section><span><em>发送 →　1.55 秒</em>　<i>← 接收　2 秒</i></span><output id="ms"></output></section>
+<input id="time" type="range" min="0" max="7" value="1" aria-label="固定时刻">
+<small>拖动滑块逐帧查看 8 个采样时刻。桌面端取自完整渲染画面，移动端取自独立的原生波纹图层。每个方向有 5 颗流星，拖尾沿波形渐细，最长占轨道宽度的 14.8%。</small>
+<details id="meteors" style="margin-top:20px"><summary>查看 macOS 原生流星动画</summary>
+<figure><figcaption><b>发送 →</b>1.55 秒</figcaption><img width="916" height="98" alt="青色流星向右移动，尾迹在左" src="../mac/design/concepts/states/motion/mac/sending.gif"></figure>
+<figure><figcaption><i>← 接收</i>2 秒</figcaption><img width="916" height="98" alt="紫色流星向左移动，尾迹在右" src="../mac/design/concepts/states/motion/mac/receiving.gif"></figure></details>
+<h2>实际界面</h2><nav id="scenes" aria-label="传输场景"></nav>
+<figure id="screen"><a id="original" target="_blank" rel="noopener"><img id="full" alt="传输状态截图"></a></figure>
+<footer><small>使用模拟任务固定进度与速率。点击画面可查看原图。</small><a id="spec">查看参数 ↗</a></footer>
+</main>
+<script>
+const $=id=>document.getElementById(id), devices={win:'Windows',mac:'macOS',iOS:'iPhone',iPad:'iPad',Android:'Android 手机',tablet:'Android 平板'};
+const frames=[0,100,250,500,750,1000,1250,1500], cases={'motion-home':'双向传输',sending:'单独发送',receiving:'单独接收',incoming:'未选设备时接收','motion-detail':'接收详情',paused:'暂停','motion-done':'完成瞬间','motion-end':'完成后','motion-reduced':'减弱动态效果'};
+let d=Object.hasOwn(devices,location.hash.slice(1))?location.hash.slice(1):'win', scene='motion-home';
+const desktop=p=>p==='mac'||p==='win', folder=p=>p==='iPad'?'iOS':p==='tablet'?'Android':p;
+const prefix=p=>'../'+folder(p)+'/design/concepts/', src=(p,f)=>prefix(p)+'states/motion/'+p+'/'+f+'.png';
+function tabs(id,values,current,change){
+ $(id).replaceChildren();
+ for(const [k,v] of Object.entries(values)){
+  const button=document.createElement('button');button.textContent=v;button.setAttribute('aria-pressed',String(k===current));
+  button.onclick=()=>{change(k);$(id).querySelector('[aria-pressed=true]').focus({preventScroll:true})};$(id).appendChild(button);
+ }
+}
+function sample(){
+ const t=frames[$('time').value];$('ms').textContent=t+' ms';$('time').setAttribute('aria-valuetext',t+' 毫秒');
+ $('ref').src=src('mac','frame-'+t);$('test').src=src(d,'frame-'+t)
+}
+function show(){
+ tabs('devices',devices,d,p=>{d=p;location.hash=p;show()});
+ const available=Object.fromEntries(Object.entries(cases).filter(([k])=>desktop(d)?k!=='paused':k!=='motion-reduced'));
+ if(!available[scene])scene='motion-home';
+ tabs('scenes',available,scene,s=>{scene=s;show()});
+ $('name').textContent=devices[d];$('crop').className=desktop(d)?'desktop':'mobile';
+ $('original').href=$('full').src=src(d,scene);$('full').alt=devices[d]+' · '+available[scene];
+ $('spec').href=prefix(d)+'slices/transfer-motion.json';sample()
+}
+$('time').oninput=sample;window.onhashchange=()=>{const p=location.hash.slice(1);if(Object.hasOwn(devices,p)&&d!==p){d=p;show()}};show()
+</script></html>

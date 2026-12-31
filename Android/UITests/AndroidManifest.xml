@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.lywildcard.filetransfer.test">
+ <uses-sdk android:minSdkVersion="30" android:targetSdkVersion="35"/>
+ <instrumentation android:name="com.lywildcard.filetransfer.Pairing" android:targetPackage="com.lywildcard.filetransfer" />
+ <application android:label="FileTransfer QA"/>
+</manifest>

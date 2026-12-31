@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="22" viewBox="0 0 150 22" role="img" aria-label="Android 11+ ARM64">
+  <title>Android 11+ ARM64</title>
+  <clipPath id="badge"><rect width="150" height="22" rx="5"/></clipPath>
+  <g clip-path="url(#badge)">
+    <rect width="150" height="22" fill="#343b46"/>
+    <rect x="72" width="78" height="22" fill="#137845"/>
+  </g>
+  <g transform="translate(7 4)"><path d="M0 11.5a7 7 0 0 1 14 0Z" fill="white"/><path d="m4 6-1.9-3.3M10 6l1.9-3.3" stroke="white" stroke-linecap="round"/><g fill="#343b46"><circle cx="4" cy="8.5" r=".8"/><circle cx="10" cy="8.5" r=".8"/></g></g>
+  <g fill="#fff" font-family="Arial, DejaVu Sans, sans-serif" font-size="11" text-anchor="middle">
+    <text x="45" y="15">Android</text>
+    <text x="111" y="15" font-weight="bold">11+ ARM64</text>
+  </g>
+</svg>

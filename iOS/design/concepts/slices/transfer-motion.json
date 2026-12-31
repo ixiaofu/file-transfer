@@ -1,0 +1,85 @@
+{
+  "reference": "mac/motion_darwin.go",
+  "flow": 22,
+  "homeWidth": 1586,
+  "homeLane": [
+    356,
+    1230,
+    228
+  ],
+  "detailLane": [
+    370,
+    1216,
+    272
+  ],
+  "directions": [
+    {
+      "name": "send",
+      "direction": 1,
+      "color": "#48ebe8",
+      "ms": 1550
+    },
+    {
+      "name": "receive",
+      "direction": -1,
+      "color": "#c2a2ff",
+      "ms": 2000
+    }
+  ],
+  "particles": {
+    "countPerDirection": 5,
+    "amplitude": 24,
+    "dualOffset": 7,
+    "fadeFactor": 18,
+    "radii": [
+      10,
+      6,
+      4
+    ],
+    "alpha": [
+      21,
+      66,
+      255
+    ],
+    "core": "#F4F8FF",
+    "arrowTravel": 24,
+    "tailSpanFraction": 0.148,
+    "curveSegments": 14,
+    "ribbonHalfWidths": [
+      9,
+      4.2,
+      1.65
+    ],
+    "ribbonAlpha": [
+      52,
+      248,
+      245
+    ],
+    "coreSize": [
+      6,
+      4
+    ]
+  },
+  "progress": {
+    "ms": 1500,
+    "clipToTransferred": true,
+    "highlightWidthMax": 64
+  },
+  "finish": {
+    "ms": 600,
+    "particles": 8,
+    "color": "#59E6AD"
+  },
+  "haloMs": 3000,
+  "reduced": "流星位置固定，保留尾迹，仅亮度变化",
+  "samplesMs": [
+    0,
+    100,
+    250,
+    500,
+    750,
+    1000,
+    1250,
+    1500
+  ]
+}

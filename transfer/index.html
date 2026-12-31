@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#151515">
+<title>FileTransfer - 局域网文件互传</title>
+<meta name="description" content="FileTransfer 支持在 Windows、Mac、iPhone、iPad 和 Android 之间直接传输文件、文件夹与文本。">
+<link rel="icon" href="assets/app.png">
+<link rel="stylesheet" href="site.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<header><div class="wrap hero">
+<div class="appicon"><img src="assets/app.png" alt=""></div>
+<div class="intro"><h1>FileTransfer</h1>
+<p class="subtitle">局域网文件互传</p>
+<p class="tagline">电脑、手机、平板之间，直接收发文件与文本</p>
+<div class="actions"><button id="share"><svg class="ic " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13"/><path d="m16 6-4-4-4 4"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/></svg>分享</button><a href="#downloads"><svg class="ic " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17V3"/><path d="m6 11 6 6 6-6"/><path d="M19 21H5"/></svg>下载</a></div></div>
+</div></header>
+<main class="wrap">
+<section class="downloads" id="downloads" aria-label="各平台下载">
+<article><h2><svg class="ic " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M1 3.6L10.1 2.3v9.1H1zm10.4-1.5L23 .5v10.9H11.4zM1 12.6h9.1v9L1 20.3zm10.4 0H23v10.9l-11.6-1.7z"/></svg>Windows</h2><p>Windows x64<span>17.4 MB</span></p><a download href="downloads/FileTransfer.exe" aria-label="下载 Windows EXE 文件"><svg class="ic " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17V3"/><path d="m6 11 6 6 6-6"/><path d="M19 21H5"/></svg>下载 EXE</a></article>
+<article><h2><svg class="ic " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg>macOS</h2><p>macOS 13+ · 通用版<span>20.6 MB</span></p><a download href="downloads/FileTransfer-macOS.zip" aria-label="下载 macOS ZIP 文件"><svg class="ic " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17V3"/><path d="m6 11 6 6 6-6"/><path d="M19 21H5"/></svg>下载 ZIP</a></article>
+<article><h2><svg class="ic " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="1.2" y="1.7" width="14.8" height="20.6" rx="2.3"/><rect x="12" y="8.2" width="10.4" height="14.1" rx="2" fill="#151515"/><path d="M16.1 19.8h2.2"/></svg>iPhone 与 iPad</h2><p>iOS / iPadOS 17+<span>8.3 MB</span></p><a download href="downloads/FileTransfer.ipa" aria-label="下载 iPhone 与 iPad IPA 文件"><svg class="ic " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17V3"/><path d="m6 11 6 6 6-6"/><path d="M19 21H5"/></svg>下载 IPA</a></article>
+<article><h2><svg class="ic " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M1 18a11 11 0 0 1 22 0Z" fill="currentColor" stroke="none"/><path d="M7 9 4.5 4.5M17 9l2.5-4.5"/><circle cx="7" cy="13" r="1.15" fill="#151515" stroke="none"/><circle cx="17" cy="13" r="1.15" fill="#151515" stroke="none"/></svg>Android</h2><p>Android 11+ · ARM64<span>8.2 MB</span></p><a download href="downloads/FileTransfer.apk" aria-label="下载 Android APK 文件"><svg class="ic " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17V3"/><path d="m6 11 6 6 6-6"/><path d="M19 21H5"/></svg>下载 APK</a></article>
+</section>
+<section aria-label="电脑端预览" class="desktop gallery">
+<button class="poster wide win" data-img="assets/win.png" aria-label="放大查看Windows界面，跨设备传文件">
+<svg class="ic watermark" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg><strong>跨设备传文件</strong><span>拖入文件或文件夹，松手即可发送</span>
+<div class="screen"><img src="assets/win.png" alt="Windows 传输主页"><div class="cluster"><img src="assets/video.png" alt=""><img src="assets/pictures.png" alt=""><img src="assets/pdf.png" alt=""></div></div>
+</button>
+<button class="poster wide mac" data-img="assets/mac.png" aria-label="放大查看Mac界面，文件夹原样保留">
+<svg class="ic watermark" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"/></svg><strong>文件夹原样保留</strong><span>逐个传输文件，中断后可从断点继续</span>
+<div class="screen"><img src="assets/mac.png" alt="macOS 任务详情"><div class="widget"><img src="assets/design.png" alt=""><div><strong>设计资料</strong><span>正在接收　·　32.8 MB/s</span><i></i></div><b>42%</b></div></div>
+</button>
+</section>
+<section class="phones" aria-label="移动端预览">
+<div class="chooser"><div role="group" aria-label="选择预览设备"><button data-device="iphone" aria-pressed="true"><svg class="ic " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>iPhone</button><button data-device="ipad" aria-pressed="false"><svg class="ic " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="20" x="4" y="2" rx="2" ry="2"/><line x1="12" x2="12.01" y1="18" y2="18"/></svg>iPad</button><button data-device="android" aria-pressed="false"><svg class="ic " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M1 18a11 11 0 0 1 22 0Z" fill="currentColor" stroke="none"/><path d="M7 9 4.5 4.5M17 9l2.5-4.5"/><circle cx="7" cy="13" r="1.15" fill="#151515" stroke="none"/><circle cx="17" cy="13" r="1.15" fill="#151515" stroke="none"/></svg>Android</button></div><span>轻点图片查看大图</span></div>
+<div class="gallery mobile" data-platform="iphone">
+<button class="poster portrait" data-page="01" data-img="assets/iphone-01.png" aria-label="放大查看双向传输">
+<svg class="ic watermark" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3 4 7l4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/></svg><strong>双向传输</strong><span>同时收发，最多并发 10 个文件</span>
+<div class="screen"><img loading="lazy" src="assets/iphone-01.png" alt="双向传输"></div>
+</button>
+<button class="poster portrait" data-page="02" data-img="assets/iphone-02.png" aria-label="放大查看扫码连接">
+<svg class="ic watermark" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></svg><strong>扫码连接</strong><span>扫一扫，添加同一网络下的设备</span>
+<div class="screen"><img loading="lazy" src="assets/iphone-02.png" alt="扫码连接"></div>
+</button>
+<button class="poster portrait" data-page="30" data-img="assets/iphone-30.png" aria-label="放大查看文本互传">
+<svg class="ic watermark" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/><path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1"/></svg><strong>文本互传</strong><span>发送整段文字，保留原有换行</span>
+<div class="screen"><img loading="lazy" src="assets/iphone-30.png" alt="文本互传"></div>
+</button>
+<button class="poster portrait" data-page="26" data-img="assets/iphone-26.png" aria-label="放大查看查看进度">
+<svg class="ic watermark" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><strong>查看进度</strong><span>每个文件的传输状态清晰可见</span>
+<div class="screen"><img loading="lazy" src="assets/iphone-26.png" alt="查看进度"></div>
+</button></div></section>
+<section class="guide">
+<h2>使用说明</h2>
+<details><summary>如何连接两台设备？<svg class="ic " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
+<p>在同一个可信局域网内打开 FileTransfer。进入「设备管理」，在一台设备上打开「本机设备码」，用另一台手机或平板的「扫一扫」连接。电脑端可以手动输入对方的 IP 地址、端口和连接密码，默认端口为 9000。</p>
+<p>设备码可能包含连接密码，请只向可信设备展示。连接后双方都能发送文件，接收端会自动保存。</p></details>
+<details><summary>下载后如何使用？<svg class="ic " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary>
+<dl><div><dt>Windows</dt><dd>下载后直接运行 FileTransfer.exe，资源已内置。此版本未签名。</dd></div><div><dt>macOS</dt><dd>解压 ZIP 后打开 FileTransfer.app。支持 Apple 芯片和 Intel 芯片，使用本地签名，未经 Apple 公证。</dd></div><div><dt>iPhone 与 iPad</dt><dd>两端共用同一个开发签名 IPA 文件，仅供下载。设备需符合签名条件，本页不提供在线安装。</dd></div><div><dt>Android</dt><dd>下载 ARM64 版 APK，按系统提示安装。首次运行请授予文件访问权限，相机仅在扫码时使用。</dd></div></dl></details>
+<details><summary>收到的文件保存在哪里？<svg class="ic " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><p>默认保存在下载目录，可在「本机设置」中更换。手机和平板收到的纯图片任务会保存到系统相册。混合任务中的图片会和其他文件一起保存在接收目录。</p></details>
+</section>
+</main>
+<footer class="wrap"><span>FileTransfer</span><a href="downloads/SHA256.txt" download>下载 SHA-256 校验文件 <svg class="ic " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg></a></footer>
+<dialog id="sharing" aria-labelledby="share-title"><button class="close" aria-label="关闭"><svg class="ic " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+<h2 id="share-title">分享下载页</h2><p>用同一局域网内的手机相机扫码打开</p>
+<img width="218" height="218" src="assets/share.png" alt="本页网址二维码">
+<div><input id="url" readonly aria-label="下载页面地址" value="http://192.168.1.199:8081/transfer/index.html"><button id="copy">复制链接</button></div><output aria-live="polite"></output>
+</dialog>
+<dialog id="preview" aria-label="应用界面预览"><button class="close" aria-label="关闭"><svg class="ic " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button><img id="full" alt="应用界面"><button id="prev" aria-label="上一张"><svg class="ic " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button><button id="next" aria-label="下一张"><svg class="ic " aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button></dialog>
+</body></html>

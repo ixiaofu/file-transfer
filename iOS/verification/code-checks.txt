@@ -1,0 +1,27 @@
+phone
+Test Case '-[TransferUITests.TransferTests testNavigation]' started.
+    t =    80.98s Added attachment named '首页'
+    t =    94.93s Added attachment named '收发文本'
+    t =    98.87s Added attachment named '设备管理'
+    t =   107.18s Added attachment named '设备码'
+    t =   113.91s Added attachment named '添加设备'
+    t =   118.22s Added attachment named '历史记录'
+    t =   121.21s Added attachment named '本机设置'
+Test Case '-[TransferUITests.TransferTests testNavigation]' passed (124.013 seconds).
+** TEST SUCCEEDED **
+pad
+Test Case '-[TransferUITests.TransferTests testNavigation]' started.
+    t =    42.72s Added attachment named '首页'
+    t =    47.39s Added attachment named '横屏'
+    t =    64.48s Added attachment named '收发文本'
+    t =    68.93s Added attachment named '设备管理'
+    t =    71.64s Added attachment named '设备码'
+    t =    77.51s Added attachment named '添加设备'
+    t =    81.95s Added attachment named '历史记录'
+    t =    84.89s Added attachment named '本机设置'
+Test Case '-[TransferUITests.TransferTests testNavigation]' passed (88.344 seconds).
+** TEST SUCCEEDED **
+mshots/device-code.png PASS QR v1 address and port
+win-qr.png PASS QR v1 address and port
+shots/phone-设备码.png PASS QR v1 address and port
+shots/pad-设备码.png PASS QR v1 address and port
